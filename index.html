@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>License Business Card</title>
+    <style>
+        /* General styles for the body to center the card */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Main container for the business card */
+        .license-card {
+            width: 90%;
+            max-width: 600px;
+            background-color: #ffffff;
+            border: 2px solid #a0aec0;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* Header section with the title */
+        .card-header {
+            text-align: center;
+            border-bottom: 2px solid #a0aec0;
+            padding-bottom: 12px;
+            margin-bottom: 12px;
+        }
+
+        .card-header h1 {
+            font-size: 1.5rem;
+            color: #2d3748;
+            margin: 0;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        /* Main content area containing photo and details */
+        .card-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+        }
+
+        /* Profile photo container */
+        .profile-photo-container {
+            flex-shrink: 0; /* Prevents the photo from shrinking */
+            border: 2px solid #a0aec0;
+            border-radius: 8px;
+            overflow: hidden;
+            width: 120px; /* Fixed width */
+            height: 150px; /* Fixed height */
+        }
+
+        .profile-photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures the image covers the container without distortion */
+        }
+
+        /* Details section */
+        .card-details {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            font-size: 0.9rem;
+        }
+
+        .detail-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .detail-item .label {
+            font-weight: bold;
+            color: #4a5568;
+            text-transform: uppercase;
+        }
+
+        .detail-item .value {
+            color: #2d3748;
+            border-bottom: 1px dashed #a0aec0;
+            padding-bottom: 2px;
+            font-weight: 500;
+        }
+
+        /* Footer for signature or additional info */
+        .card-footer {
+            text-align: right;
+            font-size: 0.8rem;
+            color: #4a5568;
+        }
+
+        /* Responsive layout for larger screens */
+        @media (min-width: 500px) {
+            .card-content {
+                flex-direction: row;
+                align-items: flex-start;
+                gap: 32px;
+            }
+            .card-details {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="license-card">
+        <div class="card-header">
+            <h1>Business License</h1>
+        </div>
+
+        <div class="card-content">
+            <div class="profile-photo-container">
+                <!-- Use a placeholder image or replace with your own -->
+                <img src="https://portfolioebin.netlify.app/assets/pfp-ClMvv6Bd.jpg" alt="Profile Photo" onerror="this.src='https://placehold.co/120x150'">
+            </div>
+
+            <div class="card-details">
+                <div class="detail-item">
+                    <span class="label">Name</span>
+                    <span class="value">Ebin Reji</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Occupation</span>
+                    <span class="value">Student</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">College</span>
+                    <span class="value">Sree Buddha College of engineering</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Contact</span>
+                    <span class="value">ebin05reji@gmail.com</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">ID Number</span>
+                    <span class="value">2023CS8302</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-footer">
+            <p>Authorized Signature</p>
+        </div>
+    </div>
+
+</body>
+</html>
