@@ -1,0 +1,110 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main container for the business card */
+.license-card {
+    width: 90%;
+    max-width: 600px;
+    background-color: #ffffff;
+    border: 2px solid #a0aec0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Header section with the title */
+.card-header {
+    text-align: center;
+    border-bottom: 2px solid #a0aec0;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+}
+
+.card-header h1 {
+    font-size: 1.5rem;
+    color: #2d3748;
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* Main content area containing photo and details */
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+/* Profile photo container */
+.profile-photo-container {
+    flex-shrink: 0; /* Prevents the photo from shrinking */
+    border: 2px solid #a0aec0;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 120px; /* Fixed width */
+    height: 150px; /* Fixed height */
+}
+
+.profile-photo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the container without distortion */
+}
+
+/* Details section */
+.card-details {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 0.9rem;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.detail-item .label {
+    font-weight: bold;
+    color: #4a5568;
+    text-transform: uppercase;
+}
+
+.detail-item .value {
+    color: #2d3748;
+    border-bottom: 1px dashed #a0aec0;
+    padding-bottom: 2px;
+    font-weight: 500;
+}
+
+/* Footer for signature or additional info */
+.card-footer {
+    text-align: right;
+    font-size: 0.8rem;
+    color: #4a5568;
+}
+
+/* Responsive layout for larger screens */
+@media (min-width: 500px) {
+    .card-content {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 32px;
+    }
+    .card-details {
+        font-size: 1rem;
+    }
+}
